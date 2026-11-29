@@ -1,0 +1,3 @@
+C:/Users/Filip/Documents/ProjektyVUT/Projekt_BPC-PRG_294058/Sprava_vydaju_prijmu/out/build/x64-debug/CMakeFiles/Sprava_vydaju_prijmu.dir
+C:/Users/Filip/Documents/ProjektyVUT/Projekt_BPC-PRG_294058/Sprava_vydaju_prijmu/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/Filip/Documents/ProjektyVUT/Projekt_BPC-PRG_294058/Sprava_vydaju_prijmu/out/build/x64-debug/CMakeFiles/rebuild_cache.dir

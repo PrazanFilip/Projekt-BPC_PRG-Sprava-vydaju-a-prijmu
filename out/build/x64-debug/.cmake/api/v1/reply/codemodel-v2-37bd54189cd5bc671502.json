@@ -1,0 +1,61 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Sprava_vydaju_prijmu",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Sprava_vydaju_prijmu::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Sprava_vydaju_prijmu-Debug-38f9f43ffccbb0cb823f.json",
+					"name" : "Sprava_vydaju_prijmu",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Filip/Documents/ProjektyVUT/Projekt_BPC-PRG_294058/Sprava_vydaju_prijmu/out/build/x64-debug",
+		"source" : "C:/Users/Filip/Documents/ProjektyVUT/Projekt_BPC-PRG_294058/Sprava_vydaju_prijmu"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}
