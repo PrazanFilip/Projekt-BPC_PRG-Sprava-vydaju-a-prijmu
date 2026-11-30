@@ -26,8 +26,17 @@ int main() {
         printf("0. Konec\n");
         printf("------------------------------------\n");
         printf("Vase volba: ");
-        scanf("%d", &volba);
 
+        // Vyreseni chyby pri zadani charakteru mimo cisla
+        if (scanf("%d", &volba) != 1) {
+             printf("Chyba: Musite zadat cislo!\n");
+
+             while (getchar() != '\n');
+
+             volba = -1; 
+             continue;   
+        }
+        
         switch (volba) {
         case 1:
             pridej_zaznam(&db);
